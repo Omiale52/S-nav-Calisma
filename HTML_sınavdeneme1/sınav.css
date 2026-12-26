@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(227, 227, 227);
+}
+.üstkısım {
+  min-height: 370px;
+    height: auto;
+  background-color: rgb(6, 0, 57);
+}
+.enüst {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(6, 0, 57);
+  padding-top: 10px;
+  padding-left: 20px;
+  margin-bottom: 30px;
+}
+.üstkısım hr {
+  border: 1px solid rgb(192, 8, 8);
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.enüst td a:hover {
+  text-decoration: underline;
+  text-decoration-color: rgb(192, 8, 8);
+}
+.enüst td a {
+  padding: 10px;
+  color: rgb(242, 242, 242);
+  margin-right: 10px;
+  text-decoration: none;
+}
+.üstkısım h1 {
+  color: rgb(242, 242, 242);
+  font-size: 20px;
+}
+.isim {
+  color: rgb(6, 222, 255);
+}
+.tanı {
+  background-color: rgb(4, 245, 16);
+  color: rgb(242, 242, 242);
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin-top: 5px;
+  width: 130px;
+  cursor: pointer;
+  text-align: center;
+}
+.resim {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  margin-left: 250px;
+  margin-top: 30px;
+}
+.tanitim {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  padding-left: 20px;
+  padding-right: 20px;
+  color: white;
+}
+.solkısım{
+    width: 50%;
+}
+.sagkısım{
+    width: 50%;
+}
+
+.solkısım {
+  display: flex;
+  margin-top: 30px;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sagkısım {
+  display: flex;
+  justify-content: center;
+}
+.hakkımda {
+  text-align: center;
+  margin: 10px;
+}
+.hakkımda p {
+  text-align: center;
+  margin-top: 10px;
+}
+.yeteneklerim {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.kart {
+  width: 31%;
+  padding: 20px;
+  text-align: center;
+  background-color: rgb(3, 205, 241);
+  border-radius: 15px;
+}
+.kart img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+}
+.yetenekler {
+  text-align: center;
+  margin: 5px;
+}
+.iletisim {
+  text-align: center;
+  margin-top: 20px;
+}
+#bilgigiris {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: white;
+  margin: 8px;
+  border-radius: 10px;
+}
+#bilgigiris p {
+  margin: 10px;
+  font-weight: bold;
+  color: rgb(6, 0, 57);
+}
+#bilgigiris input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+#bilgigiris button {
+  background-color: rgb(223, 213, 10);
+  color: white;
+  width: 90%;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#bilgigiris button:hover {
+  background-color: rgb(3, 205, 241);
+}
+#bilgigiris textarea {
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.footer {
+  background-color: rgb(6, 0, 57);
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+.scroll-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: rgba(9, 186, 71, 0.625);
+  color: white;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+@media (max-width:600px ) {
+  .yeteneklerim {
+    flex-direction: column;
+    align-items: center;
+  }
+  .kart {
+    width: 80%;
+  }
+  .tanitim {
+    flex-direction: column;
+    align-items: center;
+  }
+  .resim {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+  .sagkısım
+  .solkısım {
+    width: 100%;
+  }
+}
