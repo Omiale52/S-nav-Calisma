@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Öğrenci Kayıt Formu</title>
+    <link rel="stylesheet" href="çalışma.css" />
+  </head>
+  <body>
+    <form class="container">
+      <h1>Öğrenci Kayıt Formu</h1>
+
+      <a
+        href="https://www.google.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img src="kayit.jpg" alt="Öğrenci Resmi" />
+      </a>
+
+      <label for="adsoyad">Ad Soyad</label>
+      <input
+        type="text"
+        id="adsoyad"
+        name="adsoyad"
+        placeholder="Adınızı ve Soyadınızı Giriniz"
+        required
+      />
+
+      <label for="okulno">Okul Numarası</label>
+      <input
+        type="text"
+        id="okulno"
+        name="okulno"
+        placeholder="Okul Numaranızı Giriniz"
+        inputmode="numeric"
+        required
+      />
+
+      <label for="email">E-Posta</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="E-Posta Adresinizi Giriniz"
+        required
+      />
+
+      <label>Cinsiyet</label>
+
+      <div class="cinsiyet">
+        <label>
+          <input type="radio" name="cinsiyet" value="erkek" />
+          Erkek
+        </label>
+
+        <label>
+          <input type="radio" name="cinsiyet" value="kadin" />
+          Kadın
+        </label>
+      </div>
+
+      <label for="bolum">Bölüm</label>
+      <select id="bolum" name="bolum" required>
+        <option value="" disabled selected>Bölüm Seçiniz</option>
+        <option value="bilgisayar">Bilgisayar Mühendisliği</option>
+        <option value="elektrik">Elektrik-Elektronik Mühendisliği</option>
+        <option value="makine">Makine Mühendisliği</option>
+        <option value="insaat">İnşaat Mühendisliği</option>
+      </select>
+
+      <button type="submit">Gönder</button>
+    </form>
+    <a href="#" class="yukari">↑</a>
+  </body>
+</html>
