@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+}
+body{
+    background-color: rgb(227, 227, 227);
+}
+label{
+    display: inline-block;
+    margin-bottom: 8px;
+    width: fit-content;
+}
+input{
+    margin-bottom: 8px;
+}
+.container{
+    background-color:white;
+    margin-left: 5px;
+    margin-right: 5px;
+    height: 800px;
+    border-radius: 5px;
+}
+.title{
+    text-align: center;
+    padding-top: 15px;
+    font-size: 30px;
+    color: rgb(232, 151, 0);
+}
+.görsel{
+    margin: 10px;
+    width: 1000px;
+    height: 200px;
+}
+#Siparisver{
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+}
+#isim{
+    width:80%;
+    height: 30px;
+    border-radius: 8px;
+    border-color: rgb(207, 207, 207);
+}
+#YemekSec
+#Ekstralar
+#Adres{
+    display: flex;
+    flex-direction: column;
+}
+input[type="checkbox"] {
+   margin-right: 7px;
+}
+#İcecek{
+    width: 80%;
+    height: 30px;
+    border-radius: 8px;
+    border-color: aquamarine;
+}
+.Gönder{
+    background-color: aqua;
+    width: 80%;
+    height: 30px;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+.Gönder:hover{
+    background-color: red;
+}
+#Adres{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+#Adres p {
+    margin-bottom: 8px;
+}
+#adres-gir{
+    width: 80%;
+    height: 80px;
+}
+.scroll-top{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    background-color: blue;
+    border-radius:15px;
+    font-size: 20px;
+}
+.scroll-top:hover{background-color: rgb(107, 107, 255);}

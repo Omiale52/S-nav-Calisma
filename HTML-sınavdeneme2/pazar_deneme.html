@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="pazar.css" />
+  </head>
+  <body>
+    <div class="container">
+        <h1 class="title">Yemek Dünyası</h1>
+        <img src="yemek.webp" alt="yemek" class="görsel">
+        <form id="Siparisver">
+            <label for="Ad">Adınız Soyadınız</label>
+            <input type="text" placeholder="Adınzıı girin" id="isim" required>
+            <div id="YemekSec">
+                <label><input type="checkbox" name="Yemek" value="Hamburger">Hamburger</label>
+                <label><input type="checkbox" name="Yemek" value="Pizza">Pizza</label>
+                <label><input type="checkbox" name="Yemek" value="Tost">Tost</label>
+                <label><input type="checkbox" name="Yemek" value="Döner">Döner</label>
+            </div>
+            <div id="Ekstralar">
+                <label><input type="checkbox" name="Malzeme" value="Peynir">Peynir</label>
+                <label><input type="checkbox" name="Malzeme" value="Ketçap">Ketçap</label>
+                <label><input type="checkbox" name="Malzeme" value="Mayonez">Mayonez</label>
+            </div>
+            <label for="İcecek">İçecek Seçiniz</label>
+            <select name="İcecek" id="İcecek">
+                <option value="" disabled selected>İçecek Seçin</option>
+                <option value="Kola">Kola</option>
+                <option value="Fanta">Fanta</option>
+                <option valıe="Soda">Soda</option>
+            </select>
+            <div id="Adres">
+                <p>Adresinizi Girin</p>
+                <textarea id="adres-gir" placeholder="Adresinizi Giriniz"></textarea>
+            </div>
+            <button class="Gönder">Sipariş Ver</button>
+        </form>
+    </div>
+    <a href="#" class="scroll-top">Up</a>
+  </body>
+</html>
